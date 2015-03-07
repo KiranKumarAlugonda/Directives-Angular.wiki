@@ -178,7 +178,7 @@ We will see the output as:
    martha
 
 
-##Creating external template and loading it using `templateUrl`
+##Creating external template and loading it using 'templateUrl'
 
 
 Create a new file `userInfoCard.html`
@@ -193,9 +193,9 @@ _userInfoCard.html_
 
     Name:{{user.name}}<br /><br />
     <div ng-show='!!user.address'>Adress:<br />
-    {{user.address.street}}<br />
-    {{user.address.city}}<br />
-    {{user.address.planet}}
+      {{user.address.street}}<br />
+      {{user.address.city}}<br />
+      {{user.address.planet}}
     </div><br />
      <div> Friends:
       <div ng-repeat='friend in user.friends'>

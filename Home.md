@@ -87,10 +87,14 @@ we will see the output as:
 
 We get the output as:
 
-   Hello Plunker!
+     Hello Plunker!
 
-   Name:Kiran Kumar
-   Adress:
-   PO Box
-   Webster
-   earth
+     Name:Kiran Kumar
+   
+     Adress:
+   
+     PO Box
+   
+     Webster
+  
+     earth

@@ -164,10 +164,15 @@ We will see the output as:
     Name:Kiran Kumar
 
    Adress:
+
    PO Box
+
    Webster
+
    earth
  
    frnd1
+
    chris
+
    martha

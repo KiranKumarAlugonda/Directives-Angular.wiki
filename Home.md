@@ -5,4 +5,4 @@ Welcome to the Directives-Angular wiki!
 
 There are four types of ways in which a directive
 
-###Specifying a Directive in attribute
+###1.Specifying a Directive in attribute

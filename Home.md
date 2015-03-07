@@ -57,3 +57,9 @@ Use the same index.html as used above but adding a new scope object to display t
        template: "Name:{{user.name}}"
      }
      });
+
+we will see the output as:
+
+    ##Hello Plunker!
+
+    Name:Kiran Kumar

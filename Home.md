@@ -29,3 +29,13 @@ _Index.html_
       </body>
 
     </html>
+
+
+_script.js_
+
+
+    angular.module('app').directive('userInfoCard',function(){
+      return{
+       template: "User Info Card"
+      }
+     });

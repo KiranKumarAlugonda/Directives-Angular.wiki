@@ -8,7 +8,7 @@ There are four types of ways in which a directive
 ###1.Specifying a Directive in attribute
 ###2.Specifying using custom tag
 
-##Creating a Directive 
+##Creating a basic Directive 
 
 
 _Index.html_
@@ -38,4 +38,22 @@ _script.js_
       return{
        template: "User Info Card"
       }
+     });
+
+
+##Creating a directive and a user object to display the content
+
+
+Use the same index.html as used above but adding a new scope object to display the content as below:
+
+    angular.module('app').controller('mainCtrl',function($scope){
+      $scope.user = {
+       name: 'Kiran Kumar'
+      }
+    });
+
+    angular.module('app').directive('userInfoCard',function(){
+      return{
+       template: "Name:{{user.name}}"
+     }
      });

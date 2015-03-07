@@ -105,4 +105,31 @@ We get the output as:
 
 In the above output we have seen address object, but if the address object is empty we can hide that object(Adress) using ng-show directive
 
-For that we have to wrap the 'Address' element inside the div and use `ng-show` and use `ng-show='!!user.address'`
+If the ng-show is not used we would see like this, if there is no Address object:
+Hello Plunker!
+
+    Name:Kiran Kumar
+    Adress:
+
+
+For that we have to wrap the 'Address' element inside the div and use `ng-show` and use `ng-show='!!user.address'`. 
+
+
+    angular.module('app').controller('mainCtrl',function($scope){
+      $scope.user = {
+      name: 'Kiran Kumar'
+      }
+    });
+
+    angular.module('app').directive('userInfoCard',function(){
+     return{
+      template: "Name:{{user.name}}<br /><div ng-show='!!user.address'>Adress:<br />   {{user.address.street}}<br />{{user.address.city}}<br />{{user.address.planet}}</div>"
+      }
+    });
+
+
+We will see the output as, without the Address coloumn:
+
+     Hello Plunker!
+
+     Name:Kiran Kumar

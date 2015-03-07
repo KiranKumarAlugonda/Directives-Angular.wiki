@@ -176,3 +176,30 @@ We will see the output as:
    chris
 
    martha
+
+
+##Creating external template and loading it using `templateUrl`
+
+
+Create a new file `userInfoCard.html`
+
+
+Include this in script.js `templateUrl:userInfoCard.html`
+
+Remove the template code that was there in script.js and put that in the userInfoCard.html
+
+
+_userInfoCard.html_
+
+    Name:{{user.name}}<br /><br />
+    <div ng-show='!!user.address'>Adress:<br />
+    {{user.address.street}}<br />
+    {{user.address.city}}<br />
+    {{user.address.planet}}
+    </div><br />
+     <div> Friends:
+      <div ng-repeat='friend in user.friends'>
+      {{friend}}
+     </div>
+    </div>
+

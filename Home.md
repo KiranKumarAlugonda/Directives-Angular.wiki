@@ -98,3 +98,11 @@ We get the output as:
      Webster
   
      earth
+
+
+##Using show directive to hide the fields which do not have data
+
+
+In the above output we have seen address object, but if the address object is empty we can hide that object(Adress) using ng-show directive
+
+For that we have to wrap the 'Address' element inside the div and use `ng-show` and use `ng-show='!!user.address'`

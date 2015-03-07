@@ -133,3 +133,41 @@ We will see the output as, without the Address coloumn:
      Hello Plunker!
 
      Name:Kiran Kumar
+
+
+##Using `ng-repeat` to display list of friends
+
+
+    angular.module('app').controller('mainCtrl',function($scope){
+      $scope.user = {
+        name: 'Kiran Kumar',
+        address:{
+        street: 'PO Box',
+        city:'Webster',
+        planet:'earth'
+        },
+       friends:[
+        'frnd1',
+        'chris',
+        'martha'
+        ]
+      }
+     });
+
+    angular.module('app').directive('userInfoCard',function(){
+      return{
+      template: "Name:{{user.name}}<br /><br /><div>Adress:<br />{{user.address.street}}<br />  {{user.address.city}}<br />{{user.address.planet}}</div></br><div ng-repeat='friend in user.friends'>{{friend}}</div>"
+      }
+    });
+
+We will see the output as:
+    Name:Kiran Kumar
+
+   Adress:
+   PO Box
+   Webster
+   earth
+ 
+   frnd1
+   chris
+   martha

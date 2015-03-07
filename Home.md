@@ -60,6 +60,6 @@ Use the same index.html as used above but adding a new scope object to display t
 
 we will see the output as:
 
-    ##Hello Plunker!
+    **Hello Plunker!**
 
     Name:Kiran Kumar

@@ -203,3 +203,40 @@ _userInfoCard.html_
      </div>
     </div>
 
+
+##Types of Directives
+
+* Components:data, functionality, always implemented as custom element, can also be like buttons.
+* Decorators:ng-show, ng-click similar they are applied to attribute, and always don't have a template.
+* Structural/Templating:ng-repeat,
+
+##Creating Interactive Component Directives
+
+Here we create a controller in a directive and use a button 
+
+
+Include jquery and bootstrap in the project and keep the jquery above angular so that we can use the latest changes in jquery.
+
+We include bootstrap css in the userInfoCard.html file as below:
+
+    <div class="panel panel-primary">
+    <div class="panel-heading">{{user.name}}</div>
+       <div class="panel-body">
+       <div ng-show='!!user.address'>
+       <h4>Adress:</h4>
+        {{user.address.street}}<br />
+        {{user.address.city}}<br />
+        {{user.address.planet}}
+      </div><br />
+     <h4> Friends:</h4>
+     <ul>
+     <li ng-repeat='friend in user.friends'>
+       {{friend}}
+       </li>
+       </ul>
+       <div ng-show="!!user.rank">
+         Rank : {{user.rank}}
+       </div>
+       <button ng-show="!user.rank" class="btn btn-success" ng-click="knightMe(user)">Knight Me</button>
+     </div>
+     </div>

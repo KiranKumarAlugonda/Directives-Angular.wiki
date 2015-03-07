@@ -240,3 +240,16 @@ We include bootstrap css in the userInfoCard.html file as below:
        <button ng-show="!user.rank" class="btn btn-success" ng-click="knightMe(user)">Knight Me</button>
      </div>
      </div>
+
+We will define a controller as below:
+
+    angular.module('app').directive('userInfoCard',function(){
+     return{
+      templateUrl: "userInfoCard.html",
+      controller:function ($scope){
+       $scope.knightMe = function(user){
+       user.rank = "knight";
+       }
+      }
+     }
+    });

@@ -84,3 +84,13 @@ we will see the output as:
       template: "Name:{{user.name}}<br />Adress:<br />{{user.address.street}}<br />{{user.address.city}}<br />{{user.address.planet}}"
      }
     });
+
+We get the output as:
+
+   Hello Plunker!
+
+   Name:Kiran Kumar
+   Adress:
+   PO Box
+   Webster
+   earth

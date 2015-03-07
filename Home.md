@@ -60,6 +60,27 @@ Use the same index.html as used above but adding a new scope object to display t
 
 we will see the output as:
 
-    **Hello Plunker!**
+    Hello Plunker!
 
     Name:Kiran Kumar
+
+
+##Adding some more data to the user object
+
+    angular.module('app').controller('mainCtrl',function($scope){
+      $scope.user = {
+      name: 'Kiran Kumar',
+      address:{
+      street: 'PO Box',
+      city:'Webster',
+      planet:'earth'
+      
+      }
+     }
+    });
+
+    angular.module('app').directive('userInfoCard',function(){
+     return{
+      template: "Name:{{user.name}}<br />Adress:<br />{{user.address.street}}<br />{{user.address.city}}<br />{{user.address.planet}}"
+     }
+    });
